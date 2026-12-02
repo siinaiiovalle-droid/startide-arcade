@@ -599,6 +599,39 @@
       plays: 5000, hot: false, isNew: true,
       script: 'assets/js/games/rhythm.js',
       ratio: 'portrait', duration: '1-2 分钟'
+    },
+    {
+      id: 'airhockey',
+      name: { zh: '桌上冰球', en: 'Air Hockey' },
+      desc: { zh: '经典桌上冰球对决！拖动球拍拦截冰球并反击，把球打进对面球门。先得 7 分者获胜——AI 的手速可不慢！', en: 'Classic air hockey duel! Drag your mallet to block and strike, shoot the puck into the goal. First to 7 wins!' },
+      genre: { zh: '街机竞技', en: 'Arcade' },
+      icon: '🥌', hue: '#0ea5e9',
+      tags: [{ zh: '对战', en: 'Versus' }, { zh: '手感', en: 'Skill' }],
+      plays: 5000, hot: false, isNew: true,
+      script: 'assets/js/games/airhockey.js',
+      ratio: 'portrait', duration: '1-3 分钟'
+    },
+    {
+      id: 'wordtiles',
+      name: { zh: '单词拼图', en: 'Word Tiles' },
+      desc: { zh: '看中文释义拼单词！从打乱的字母块中依次点选拼出答案，敲键盘也行；拼对越快连击越高，限时完成全部单词！', en: 'Spell the word from scrambled letter tiles by its Chinese meaning! Type or tap — beat the clock and finish them all!' },
+      genre: { zh: '益智教育', en: 'Education' },
+      icon: '🔤', hue: '#f59e0b',
+      tags: [{ zh: '英语', en: 'Words' }, { zh: '益智', en: 'Brain' }],
+      plays: 5000, hot: false, isNew: true,
+      script: 'assets/js/games/wordtiles.js',
+      ratio: 'portrait', duration: '2-4 分钟'
+    },
+    {
+      id: 'kiteline',
+      name: { zh: '风筝断线', en: 'Kite Line' },
+      desc: { zh: '按住收线让风筝爬升，松手放线滑降——但张力涨满线会崩断！躲开雷云与飞鸟，捡星星加分，撑过 60 秒！', en: 'Hold to reel in and climb, release to glide down — but the string snaps if tension maxes out! Dodge clouds and birds, grab stars, survive 60s!' },
+      genre: { zh: '休闲反应', en: 'Reflex' },
+      icon: '🪁', hue: '#22d3ee',
+      tags: [{ zh: '飞行', en: 'Flying' }, { zh: '操控', en: 'Skill' }],
+      plays: 5000, hot: false, isNew: true,
+      script: 'assets/js/games/kiteline.js',
+      ratio: 'portrait', duration: '1-2 分钟'
     }
   ];
 
