@@ -632,6 +632,39 @@
       plays: 5000, hot: false, isNew: true,
       script: 'assets/js/games/kiteline.js',
       ratio: 'portrait', duration: '1-2 分钟'
+    },
+    {
+      id: 'fishing2',
+      name: { zh: '捕鱼达人', en: 'Fish Master' },
+      desc: { zh: '金币炮台打鱼！瞄准发射炮弹按概率捕获，鱼越大金币越多越难捕；上下键换炮台等级提升威力。60 秒结束时金币就是分数，别打破产啦！', en: 'Fire cannon shots to catch fish for coins! Bigger fish pay more but are harder to net. Upgrade your cannon — coins are your score when time runs out!' },
+      genre: { zh: '休闲街机', en: 'Arcade' },
+      icon: '🐟', hue: '#38bdf8',
+      tags: [{ zh: '金币', en: 'Coins' }, { zh: '射击', en: 'Shooting' }],
+      plays: 5000, hot: false, isNew: true,
+      script: 'assets/js/games/fishing2.js',
+      ratio: 'portrait', duration: '1-2 分钟'
+    },
+    {
+      id: 'whack2',
+      name: { zh: '打地鼠 2', en: 'Whack-a-Mole 2' },
+      desc: { zh: '打地鼠进阶版！4×3 大场地 + 挥锤冷却：敲中蓝色双锤鼠激活 6 秒无冷却双锤狂欢，炸弹鼠千万别碰。冲上 500 分提前获得胜利结算！', en: 'Advanced whack-a-mole! Hit blue duo-moles for 6s of no-cooldown double hammer madness, avoid bomb moles. Reach 500 points for an instant win!' },
+      genre: { zh: '休闲反应', en: 'Reflex' },
+      icon: '🔨', hue: '#fb923c',
+      tags: [{ zh: '手速', en: 'Speed' }, { zh: '道具', en: 'Power-up' }],
+      plays: 5000, hot: false, isNew: true,
+      script: 'assets/js/games/whack2.js',
+      ratio: 'portrait', duration: '1 分钟'
+    },
+    {
+      id: 'fifteen2',
+      name: { zh: '数字华容道 2', en: 'Number Puzzle 2' },
+      desc: { zh: '数字华容道进阶！B/H 键智能提示高亮推荐一步，每次 -40 分，零提示通关额外加 150 分。步数越少、用时越短分越高！', en: 'Advanced 15-puzzle! Smart hints (B/H) highlight the best slide, -40 each; win with zero hints for a +150 perfect bonus!' },
+      genre: { zh: '益智解谜', en: 'Brain' },
+      icon: '🧠', hue: '#a78bfa',
+      tags: [{ zh: '提示', en: 'Hints' }, { zh: '益智', en: 'Puzzle' }],
+      plays: 5000, hot: false, isNew: true,
+      script: 'assets/js/games/fifteen2.js',
+      ratio: 'portrait', duration: '1-5 分钟'
     }
   ];
 
