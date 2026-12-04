@@ -16,7 +16,7 @@ KIND_HINTS = [
     ("balloon", ["balloon", "kite", "kiteline"]),
     ("pipe", ["pipe", "plumb"]),
     ("music", ["rhythm", "music", "beat"]),
-    ("number", ["2048", "sudoku", "guessnum"]),
+    ("number", ["2048", "sudoku", "guessnum", "memnum"]),
     ("mole", ["whack", "mole"]),
     ("bird", ["flappy", "bird"]),
     ("dino", ["dino"]),
