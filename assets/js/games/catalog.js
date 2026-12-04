@@ -665,6 +665,39 @@
       plays: 5000, hot: false, isNew: true,
       script: 'assets/js/games/fifteen2.js',
       ratio: 'portrait', duration: '1-5 分钟'
+    },
+    {
+      id: 'snake2',
+      name: { zh: '贪吃蛇对战', en: 'Snake Duel' },
+      desc: { zh: '同屏蛇王争霸！与 AI 蛇抢食成长，撞墙撞身即出局，金色果实一次长三节。击杀对手或终局更长的一方获胜！', en: 'Duel an AI snake for food! Crash into walls or bodies and you are out. Golden fruit grows 3 segments. Longer snake wins!' },
+      genre: { zh: '街机竞技', en: 'Arcade' },
+      icon: '🐍', hue: '#a3e635',
+      tags: [{ zh: '对战', en: 'Versus' }, { zh: '经典', en: 'Classic' }],
+      plays: 5000, hot: false, isNew: true,
+      script: 'assets/js/games/snake2.js',
+      ratio: 'portrait', duration: '1-2 分钟'
+    },
+    {
+      id: 'bubble2',
+      name: { zh: '泡泡射击 2', en: 'Bubble Shooter 2' },
+      desc: { zh: '泡泡龙进阶！道具球：彩虹球万能配色、炸弹球 3×3 连爆、激光球穿透整列。B 键可换球，冲上 800 分提前获胜，别让泡泡压过死线！', en: 'Advanced bubble shooter! Power bubbles: rainbow wildcard, 3x3 bomb blast and piercing laser. Swap with B, hit 800 points for an instant win!' },
+      genre: { zh: '益智射击', en: 'Puzzle Shooter' },
+      icon: '🎯', hue: '#22d3ee',
+      tags: [{ zh: '道具', en: 'Power-up' }, { zh: '三消', en: 'Match-3' }],
+      plays: 5000, hot: false, isNew: true,
+      script: 'assets/js/games/bubble2.js',
+      ratio: 'portrait', duration: '2-4 分钟'
+    },
+    {
+      id: 'memnum',
+      name: { zh: '记忆数字', en: 'Memory Digits' },
+      desc: { zh: '数字一闪而过！记住闪现的数字序列并按原顺序复现，每答对一位加长一位；键盘数字键或触屏键盘输入，三命机制，看你能记到几位！', en: 'Watch the digits flash, then repeat the sequence in order! Keyboard or on-screen numpad; each round adds a digit. How far can your memory go?' },
+      genre: { zh: '益智记忆', en: 'Memory' },
+      icon: '🔢', hue: '#f472b6',
+      tags: [{ zh: '记忆', en: 'Memory' }, { zh: '脑力', en: 'Brain' }],
+      plays: 5000, hot: false, isNew: true,
+      script: 'assets/js/games/memnum.js',
+      ratio: 'portrait', duration: '1-3 分钟'
     }
   ];
 
